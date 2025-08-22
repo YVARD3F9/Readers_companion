@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.dark-mode {
+    background-color: #1e1e1e;
+    color: #ddd;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+}
+
+.controls {
+    margin-bottom: 20px;
+}
+
+select, button {
+    margin-left: 10px;
+    padding: 5px 10px;
+    font-size: 14px;
+}
+
+.translations-box {
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 5px;
+    background: #fff;
+    transition: background 0.3s;
+}
+
+.dark-mode .translations-box {
+    background-color: #2a2a2a;
+    border-color: #444;
+}
+
+.translation-item {
+    padding: 10px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.dark-mode .translation-item {
+    border-color: #444;
+}
+
+.timestamp {
+    font-size: 12px;
+    color: #888;
+    display: block;
+}
+
+.translated-text {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+button {
+    cursor: pointer;
+    background: #007bff;
+    border: none;
+    color: white;
+    border-radius: 4px;
+}
+
+button:hover {
+    background: #0056b3;
+}
